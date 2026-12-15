@@ -13,3 +13,8 @@ __pycache__/
 .beads/proxieddb/
 *.gate.lock*
 RESEARCH/
+
+# hygiene sweep 2026-12-15 (env_gh): missing standard entries — existing entries untouched
+.beads/
+.env
+*.pyc
