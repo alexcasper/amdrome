@@ -77,3 +77,4 @@ export:
     git-add: true
 validation:
     on-create: warn
+    on-close: warn
